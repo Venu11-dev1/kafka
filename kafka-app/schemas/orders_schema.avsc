@@ -1,0 +1,9 @@
+{
+  "type": "record",
+  "name": "Order",
+  "fields": [
+    { "name": "order_id", "type": "string" },
+    { "name": "user_email", "type": "string" },
+    { "name": "status", "type": "string" }
+  ]
+}
